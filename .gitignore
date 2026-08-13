@@ -1,0 +1,22 @@
+# Security (NEVER UPLOAD API KEYS)
+.env
+
+# Virtual Environments
+venv/
+env/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Vector Database (Too large for GitHub, should be generated locally)
+faiss_index/
+
+# Promptfoo Testing & Logs
+.promptfoo/
+promptfoo-logs/
+
+# Optional: Ignore the raw datasets if they contain PII or are too heavy
+# Factsheet_July-2026.pdf
+# Customer_Data_.csv
